@@ -1,0 +1,12 @@
+{
+  "fire_lab": {
+    "disaster": "fire",
+    "location": "lab",
+    "floor": 2
+  },
+  "earthquake_classroom": {
+    "disaster": "earthquake",
+    "location": "classroom",
+    "floor": 1
+  }
+}
