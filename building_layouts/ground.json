@@ -1,0 +1,47 @@
+{
+  "floor": "ground",
+
+  "nodes": [
+    "rooms_left", "rooms_right",
+    "reception",
+    "toilet",
+    "lift", "staircase1", "staircase2",
+    "passage",
+    "exit1", "exit2",
+    "assembly_point"
+  ],
+
+  "edges": [
+    ["rooms_left", "passage"],
+    ["rooms_right", "passage"],
+    ["reception", "passage"],
+    ["toilet", "passage"],
+
+    ["passage", "staircase1"],
+    ["passage", "staircase2"],
+    ["passage", "lift"],
+
+    ["staircase1", "exit1"],
+    ["staircase2", "exit2"],
+
+    ["exit1", "assembly_point"],
+    ["exit2", "assembly_point"]
+  ],
+
+  "metadata": {
+    "rooms_left": {"type": "room", "label": "Rooms (Left Wing)"},
+    "rooms_right": {"type": "room", "label": "Rooms (Right Wing)"},
+    "reception": {"type": "admin", "label": "Reception"},
+    "toilet": {"type": "toilet", "label": "Toilet"},
+
+    "lift": {"type": "lift", "label": "Lift"},
+    "staircase1": {"type": "staircase", "label": "Staircase A"},
+    "staircase2": {"type": "staircase", "label": "Staircase B"},
+
+    "passage": {"type": "corridor", "label": "Main Corridor"},
+
+    "exit1": {"type": "exit", "label": "Exit A"},
+    "exit2": {"type": "exit", "label": "Exit B"},
+    "assembly_point": {"type": "safe_zone", "label": "Assembly Point"}
+  }
+}

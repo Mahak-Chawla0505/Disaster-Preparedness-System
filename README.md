@@ -1,49 +1,57 @@
-# Disaster Preparedness System
+# 🏢 Hostel Disaster Preparedness System (Symbolic AI)
 
-A rule-based disaster preparedness system using Symbolic AI.
+## 📌 Overview
+This project is a **Symbolic AI-based evacuation system** for a hostel building.  
+It uses **Prolog for reasoning** and **graph-based path planning** for evacuation.
 
-## Features
-- Fire, Earthquake, Flood simulation
-- Phase-based actions (Prepare, During, After)
-- Evacuation planning
-- Prolog knowledge base
-- Interactive dashboard
+---
 
-## Technologies
-- Python
-- Flask
-- Streamlit
-- Prolog (SWI-Prolog)
-- NetworkX
+## 🧠 Features
 
-## Installation
+- 🔥 Multi-disaster handling:
+  - Fire
+  - Flood
+  - Earthquake
+  - Gas Leak
 
-1 Install Python
-2 Install SWI-Prolog
-3 Install dependencies
+- 🧩 Symbolic reasoning using Prolog
+- 🏢 Location-aware decisions (room, corridor, staircase, etc.)
+- 🛣️ Shortest path evacuation using NetworkX
+- 🖥️ Interactive UI using Streamlit
 
+---
+
+## 🏗️ Building Model
+
+Simplified **2-floor hostel structure**:
+- Ground Floor
+- First Floor
+
+Includes:
+- Rooms
+- Corridors
+- Staircases
+- Lift
+- Exits
+- Assembly Point
+
+---
+
+## ⚙️ How It Works
+
+1. User selects:
+   - Disaster
+   - Phase
+   - Starting Location
+
+2. System:
+   - Determines actions using **Prolog rules**
+   - Computes evacuation path using **graph traversal**
+
+---
+
+## 🚀 How to Run
+
+### 1. Install dependencies
+```bash
 pip install -r requirements.txt
-
-## Run Backend
-
-python app.py
-
-## Run Dashboard
-
-streamlit run dashboard.py
-
-## Example Output
-
-Fire → Lab → During
-
-Actions:
-- Crawl low
-- Use exit
-- Check doorknob
-- Call 100
-
-Path:
-Lab → Exit2 → Exit1
-
-## Author
-Your Name

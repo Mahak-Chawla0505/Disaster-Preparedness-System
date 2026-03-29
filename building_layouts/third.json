@@ -1,0 +1,71 @@
+{
+  "floor": "third",
+
+  "nodes": [
+    "rooms_left", "rooms_right", "rooms_rear",
+    "toilet1", "toilet2", "toilet3", "toilet4",
+    "balcony1", "balcony2", "balcony3", "balcony4",
+    "lift", "staircase1", "staircase2",
+    "courtyard",
+    "passage_left", "passage_rear", "passage_right",
+    "exit1", "exit2"
+  ],
+
+  "edges": [
+    ["rooms_left", "passage_left"],
+    ["rooms_right", "passage_right"],
+    ["rooms_rear", "passage_rear"],
+
+    ["toilet1", "passage_left"],
+    ["toilet2", "passage_left"],
+    ["toilet3", "passage_right"],
+    ["toilet4", "passage_right"],
+
+    ["balcony1", "passage_left"],
+    ["balcony2", "passage_left"],
+    ["balcony3", "passage_right"],
+    ["balcony4", "passage_right"],
+
+    ["lift", "courtyard"],
+
+    ["staircase1", "passage_left"],
+    ["staircase2", "passage_right"],
+
+    ["passage_left", "passage_rear"],
+    ["passage_rear", "passage_right"],
+
+    ["courtyard", "passage_rear"],
+
+    ["passage_left", "exit1"],
+    ["passage_right", "exit2"]
+  ],
+
+  "metadata": {
+    "rooms_left": {"type": "room"},
+    "rooms_right": {"type": "room"},
+    "rooms_rear": {"type": "room"},
+
+    "toilet1": {"type": "toilet"},
+    "toilet2": {"type": "toilet"},
+    "toilet3": {"type": "toilet"},
+    "toilet4": {"type": "toilet"},
+
+    "balcony1": {"type": "balcony"},
+    "balcony2": {"type": "balcony"},
+    "balcony3": {"type": "balcony"},
+    "balcony4": {"type": "balcony"},
+
+    "lift": {"type": "vertical"},
+    "staircase1": {"type": "vertical"},
+    "staircase2": {"type": "vertical"},
+
+    "courtyard": {"type": "open"},
+
+    "passage_left": {"type": "corridor"},
+    "passage_rear": {"type": "corridor"},
+    "passage_right": {"type": "corridor"},
+
+    "exit1": {"type": "exit"},
+    "exit2": {"type": "exit"}
+  }
+}

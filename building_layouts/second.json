@@ -1,0 +1,71 @@
+{
+  "floor": "third",
+
+  "nodes": [
+    "rooms_left", "rooms_right", "rooms_rear",
+    "toilet1", "toilet2", "toilet3", "toilet4",
+    "balcony1", "balcony2", "balcony3", "balcony4",
+    "lift", "staircase1", "staircase2",
+    "courtyard",
+    "passage_left", "passage_rear", "passage_right",
+    "exit1", "exit2"
+  ],
+
+  "edges": [
+    ["rooms_left", "passage_left"],
+    ["rooms_right", "passage_right"],
+    ["rooms_rear", "passage_rear"],
+
+    ["toilet1", "passage_left"],
+    ["toilet2", "passage_left"],
+    ["toilet3", "passage_right"],
+    ["toilet4", "passage_right"],
+
+    ["balcony1", "passage_left"],
+    ["balcony2", "passage_left"],
+    ["balcony3", "passage_right"],
+    ["balcony4", "passage_right"],
+
+    ["lift", "courtyard"],
+
+    ["staircase1", "passage_left"],
+    ["staircase2", "passage_right"],
+
+    ["passage_left", "passage_rear"],
+    ["passage_rear", "passage_right"],
+
+    ["courtyard", "passage_rear"],
+
+    ["passage_left", "exit1"],
+    ["passage_right", "exit2"]
+  ],
+
+  "metadata": {
+    "rooms_left": {"type": "room", "label": "Rooms (Left Wing)"},
+    "rooms_right": {"type": "room", "label": "Rooms (Right Wing)"},
+    "rooms_rear": {"type": "room", "label": "Rooms (Rear Wing)"},
+
+    "toilet1": {"type": "toilet", "label": "Toilet 1"},
+    "toilet2": {"type": "toilet", "label": "Toilet 2"},
+    "toilet3": {"type": "toilet", "label": "Toilet 3"},
+    "toilet4": {"type": "toilet", "label": "Toilet 4"},
+
+    "balcony1": {"type": "balcony", "label": "Balcony 1"},
+    "balcony2": {"type": "balcony", "label": "Balcony 2"},
+    "balcony3": {"type": "balcony", "label": "Balcony 3"},
+    "balcony4": {"type": "balcony", "label": "Balcony 4"},
+
+    "lift": {"type": "lift", "label": "Lift"},
+    "staircase1": {"type": "staircase", "label": "Staircase A"},
+    "staircase2": {"type": "staircase", "label": "Staircase B"},
+
+    "courtyard": {"type": "open", "label": "Courtyard"},
+
+    "passage_left": {"type": "corridor", "label": "Left Corridor"},
+    "passage_rear": {"type": "corridor", "label": "Rear Corridor"},
+    "passage_right": {"type": "corridor", "label": "Right Corridor"},
+
+    "exit1": {"type": "exit", "label": "Exit A"},
+    "exit2": {"type": "exit", "label": "Exit B"}
+  }
+}
