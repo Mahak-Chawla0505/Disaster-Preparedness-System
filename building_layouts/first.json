@@ -23,8 +23,8 @@
   "metadata": {
     "rooms_left": {"type": "room", "label": "Rooms (Left Wing)"},
     "rooms_right": {"type": "room", "label": "Rooms (Right Wing)"},
-    "study_room": {"type": "study", "label": "Study Room"},
-    "toilet": {"type": "toilet", "label": "Toilet"},
+    "study_room": {"type": "room", "label": "Study Room"},
+    "toilet": {"type": "room", "label": "Toilet"},
 
     "lift": {"type": "lift", "label": "Lift"},
     "staircase1": {"type": "staircase", "label": "Staircase A"},

@@ -45,6 +45,11 @@ action(fire, during, corridor, stay_low).
 action(fire, during, staircase, move_down).
 action(fire, during, staircase, do_not_use_lift).
 
+% 🔥 ADDED (important safety intelligence)
+action(fire, during, lift, avoid_lift).
+
+action(fire, during, open, move_away_from_fire).
+
 action(fire, after, general, check_safety).
 
 action(fire, prepare, general, install_smoke_alarm).
@@ -60,6 +65,9 @@ action(flood, during, corridor, evacuate_upwards).
 
 action(flood, during, staircase, move_up).
 
+% 🌊 ADDED (logical completion)
+action(flood, during, open, move_to_higher_area).
+
 action(flood, after, general, avoid_floodwater).
 
 action(flood, prepare, general, emergency_kit).
@@ -68,22 +76,22 @@ action(flood, prepare, general, emergency_kit).
 % GAS LEAK / CHEMICAL HAZARD
 % ======================
 
-% 🏠 Inside room → contain & avoid ignition
+% 🏠 Inside room
 action(gas_leak, during, room, open_windows).
 action(gas_leak, during, room, avoid_electrical_switches).
 action(gas_leak, during, room, cover_face_with_cloth).
 
-% 🚶 Corridor → controlled evacuation
+% 🚶 Corridor
 action(gas_leak, during, corridor, evacuate_calmly).
 action(gas_leak, during, corridor, move_away_from_source).
 
-% 🪜 Staircase → go down safely
+% 🪜 Staircase
 action(gas_leak, during, staircase, move_down).
 
-% 🛗 Lift → avoid (very important logic)
+% 🛗 Lift
 action(gas_leak, during, lift, avoid_lift).
 
-% 🌿 Open areas (like courtyard)
+% 🌿 Open areas
 action(gas_leak, during, open, seek_fresh_air).
 
 % AFTER
@@ -94,6 +102,9 @@ action(gas_leak, after, general, seek_medical_help).
 action(gas_leak, prepare, general, know_ventilation_system).
 action(gas_leak, prepare, general, emergency_kit).
 
-% fallback for unknown indoor areas
-action(gas_leak, during, general, stay_calm).
-action(gas_leak, during, general, move_to_fresh_air).
+% ======================
+% GLOBAL FALLBACK (CRITICAL)
+% ======================
+
+action(_, during, general, stay_calm).
+action(_, during, general, follow_emergency_signs).

@@ -5,6 +5,7 @@
     "rooms_left", "rooms_right",
     "reception",
     "toilet",
+    "courtyard",
     "lift", "staircase1", "staircase2",
     "passage",
     "exit1", "exit2",
@@ -20,6 +21,7 @@
     ["passage", "staircase1"],
     ["passage", "staircase2"],
     ["passage", "lift"],
+    ["passage", "courtyard"],
 
     ["staircase1", "exit1"],
     ["staircase2", "exit2"],
@@ -31,8 +33,10 @@
   "metadata": {
     "rooms_left": {"type": "room", "label": "Rooms (Left Wing)"},
     "rooms_right": {"type": "room", "label": "Rooms (Right Wing)"},
-    "reception": {"type": "admin", "label": "Reception"},
-    "toilet": {"type": "toilet", "label": "Toilet"},
+    "reception": {"type": "room", "label": "Reception"},
+    "toilet": {"type": "room", "label": "Toilet"},
+
+    "courtyard": {"type": "open", "label": "Courtyard"},
 
     "lift": {"type": "lift", "label": "Lift"},
     "staircase1": {"type": "staircase", "label": "Staircase A"},
